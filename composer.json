@@ -1,0 +1,19 @@
+{
+    "name": "durga/gurha",
+    "description": "My library",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Durga\\Gurha\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "pushpendra",
+            "email": "pk@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {}
+}
